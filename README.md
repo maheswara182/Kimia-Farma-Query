@@ -1,6 +1,4 @@
 # Proyek Analisis Kinerja Kimia Farma 2020-2023 dengan Google Looker Studio
-Berdasarkan deskripsi yang Anda berikan, berikut adalah tabel analisis yang harus Anda buat, lengkap dengan kolom-kolom wajib beserta penjelasannya:
-
 ---
 ## Challenge 1
 
